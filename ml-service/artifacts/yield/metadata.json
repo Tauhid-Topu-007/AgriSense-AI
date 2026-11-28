@@ -1,0 +1,73 @@
+{
+  "task": "yield",
+  "model_version": "yield-v1.0",
+  "algorithm": "linear",
+  "features": [
+    "crop",
+    "district",
+    "year",
+    "prev_year_yield"
+  ],
+  "yield_unit": "tons/hectare",
+  "validation_metrics": {
+    "linear": {
+      "mae": 0.2586,
+      "rmse": 0.413,
+      "r2": 0.9707,
+      "wape": 0.0892
+    },
+    "xgboost": {
+      "mae": 0.2489,
+      "rmse": 0.4258,
+      "r2": 0.9688,
+      "wape": 0.0858
+    },
+    "lightgbm": {
+      "mae": 0.2522,
+      "rmse": 0.4324,
+      "r2": 0.9679,
+      "wape": 0.087
+    }
+  },
+  "test_metrics": {
+    "mae": 0.2449,
+    "rmse": 0.3811,
+    "r2": 0.9773,
+    "wape": 0.0798
+  },
+  "residual_quantiles": {
+    "q05": -0.36759455706792205,
+    "q95": 0.9610247473724121
+  },
+  "interval_validation_coverage": 0.9,
+  "explainable": false,
+  "global_importance": [],
+  "split": {
+    "type": "temporal",
+    "train_years": [
+      "1984",
+      "2011"
+    ],
+    "val_years": [
+      "2012",
+      "2017"
+    ],
+    "test_years": [
+      "2018",
+      "2023"
+    ]
+  },
+  "leakage_notes": "production excluded from features; prev_year_yield is shifted within crop+district.",
+  "extra_reports": {
+    "district_group_cv": {
+      "mae": 0.2121,
+      "rmse": 0.3486,
+      "r2": 0.9706,
+      "wape": 0.089
+    }
+  },
+  "dataset_note": "",
+  "dataset_path": "data\\raw\\bangladesh_crop_yield\\data\\processed\\crop_climate_long.csv",
+  "seed": 42,
+  "trained_at": "2026-11-28T16:41:31.734271+00:00"
+}

@@ -14,5 +14,5 @@ ml-service/data/raw/*/*
 ml-service/data/external/*/*
 ml-service/data/interim/*
 ml-service/data/processed/*/*
-ml-service/artifacts/*/
+# ml-service/artifacts/*/
 !**/.gitkeep
