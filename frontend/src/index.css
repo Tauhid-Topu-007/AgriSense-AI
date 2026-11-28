@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-paper font-sans text-ink antialiased; }
+  h1, h2, h3 { @apply font-display tracking-tight; }
+  :focus-visible { outline: 2px solid #2C7A8C; outline-offset: 2px; }
+}
+@layer components {
+  .input { @apply w-full rounded-md border border-line bg-white px-3 py-2 text-sm focus:border-river; }
+  .btn { @apply inline-flex items-center justify-center rounded-md bg-canopy px-4 py-2 text-sm font-semibold text-white transition hover:bg-canopy-dark disabled:opacity-50; }
+  .btn-ghost { @apply inline-flex items-center justify-center rounded-md border border-line bg-white px-4 py-2 text-sm font-semibold text-ink hover:bg-canopy-soft disabled:opacity-50; }
+  .card { @apply rounded-lg border border-line bg-white p-5; }
+}
+/* faint field-contour texture used on the sidebar and landing hero */
+.contours {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240' fill='none' stroke='%23ffffff' stroke-opacity='.07'%3E%3Cpath d='M0 40Q60 0 120 40T240 40M0 90Q60 50 120 90T240 90M0 140Q60 100 120 140T240 140M0 190Q60 150 120 190T240 190'/%3E%3C/svg%3E");
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

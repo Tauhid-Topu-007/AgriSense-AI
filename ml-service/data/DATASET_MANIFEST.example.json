@@ -1,0 +1,9 @@
+{
+  "dataset": "SPAS-Dataset-BD",
+  "source_url": "https://data.mendeley.com/datasets/cphdw4z5kw/1",
+  "license": "FILL IN from the dataset page",
+  "version": "1",
+  "download_date": "YYYY-MM-DD",
+  "files": [{ "name": "file.csv", "sha256": "..." }],
+  "notes": "Units, target columns and caveats after reading the data dictionary"
+}

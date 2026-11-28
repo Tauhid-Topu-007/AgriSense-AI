@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "version": "rules-v0.1",
+    "verified": false,
+    "note": "PLACEHOLDER thresholds so the pipeline runs end to end. Not agronomic advice. Replace with values from official Bangladesh guidance (e.g. BARC) and set verified=true only after review. Units must match how soil tests are reported."
+  },
+  "default_ph_range": [5.5, 7.5],
+  "default_bands": {
+    "N": { "low_below": 20, "high_above": 120, "unit": "unverified" },
+    "P": { "low_below": 10, "high_above": 60,  "unit": "unverified" },
+    "K": { "low_below": 40, "high_above": 200, "unit": "unverified" }
+  },
+  "crops": {
+    "rice": { "ph_range": [5.5, 7.0], "bands": {}, "doses": {}, "stage_notes": {} }
+  }
+}
