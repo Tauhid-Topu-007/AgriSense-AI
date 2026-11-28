@@ -1,5 +1,7 @@
 # AgriSense AI
 
+![Alt text describing the image](images/img1.png)
+
 Agriculture decision-support platform: crop recommendation, yield prediction and fertilizer guidance, with SHAP explanations.
 Stack: React + Vite + Tailwind, Node.js/Express + MongoDB, Python FastAPI ML service.
 
